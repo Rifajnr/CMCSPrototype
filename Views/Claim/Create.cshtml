@@ -1,0 +1,30 @@
+﻿@model CMCSPrototype.Models.Claim
+@{
+    ViewBag.Title = "Submit Claim";
+}
+
+<h2>Submit Claim</h2>
+
+@using (Html.BeginForm())
+{
+    <div>
+        @Html.LabelFor(m => m.LecturerName)
+        <br />
+        @Html.TextBoxFor(m => m.LecturerName)
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.HoursWorked)
+        <br />
+        @Html.TextBoxFor(m => m.HoursWorked)
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.HourlyRate)
+        <br />
+        @Html.TextBoxFor(m => m.HourlyRate)
+    </div>
+
+    <br />
+    <button type="submit">Submit Claim</button>
+}
